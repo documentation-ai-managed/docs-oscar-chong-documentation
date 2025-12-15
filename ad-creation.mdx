@@ -1,0 +1,118 @@
+---
+title: Guide to Creating Ad Creatives
+description: Step-by-step instructions on leveraging AdsTurbo's AI tools to design compelling and high-converting ad content.
+---
+
+## Overview
+
+AdsTurbo's AI-powered platform simplifies ad creative generation. You input campaign details, and the system produces optimized visuals and copy tailored to your goals. This guide walks you through generation, customization, and best practices to maximize conversions.
+
+<Callout kind="tip">
+  Start with clear campaign objectives like `{targetAudience}` and `{conversionGoal}` to get the best AI results.
+</Callout>
+
+## Generate Ad Creatives with AI
+
+Follow these steps to create your first ad creative using AdsTurbo's dashboard or API.
+
+<Steps>
+  <Step title="Define Campaign Parameters" icon="settings">
+    Log in to your AdsTurbo dashboard. Navigate to **Ad Creatives** > **New Creative**.
+
+    Specify details:
+    - Platform: Facebook, Google, Instagram
+    - Objective: Awareness, Traffic, Conversions
+    - Budget range: `{100-5000}` USD
+  </Step>
+  <Step title="Input AI Prompt" icon="zap">
+    Enter a descriptive prompt. Use specific language for better outputs.
+
+    <CodeGroup tabs="Basic,Advanced">
+      ```text
+      Generate a Facebook ad for running shoes targeting fitness enthusiasts. Focus on speed and comfort.
+      ```
+      ```text
+      Create a high-converting Instagram carousel ad for eco-friendly running shoes. Audience: 25-35 year old urban runners. Emphasize sustainability, lightweight design, and 20% discount. Use vibrant greens and action shots.
+      ```
+    </CodeGroup>
+  </Step>
+  <Step title="Generate and Preview" icon="play">
+    Click **Generate**. Review AI suggestions in the preview pane. Edit text or swap images as needed.
+  </Step>
+  <Step title="Export or Deploy" icon="download">
+    Export as PNG/MP4 or directly schedule to your ad platform.
+  </Step>
+</Steps>
+
+## Customize for Target Audiences
+
+Tailor creatives to resonate with specific groups using audience segmentation.
+
+<Tabs>
+  <Tab title="B2B Professionals" icon="users">
+    Focus on ROI and efficiency.
+
+    | Element | Recommendation |
+    |---------|----------------|
+    | Copy    | "Boost team productivity by 30%" |
+    | Visuals | Professional headshots, charts |
+    | CTA     | "Schedule Demo" |
+
+    <Image
+      src="https://example.com/b2b-ad-example.png"
+      alt="B2B ad creative example"
+      width="600"
+      height="400"
+    />
+  </Tab>
+  <Tab title="E-commerce Shoppers" icon="shopping-cart">
+    Emphasize deals and urgency.
+
+    <CodeGroup tabs="Copy Variant,Visual Tips">
+      ```text
+      "Flash Sale: 50% off sitewide! Limited time only. Shop now."
+      ```
+      ```text
+      - Hero image: Product with price slash
+      - Colors: Red accents for urgency
+      - Mobile-optimized: `<600px` width
+      ```
+    </CodeGroup>
+  </Tab>
+  <Tab title="Gen Z Influencers" icon="trending-up">
+    Use trendy, authentic vibes.
+
+    - Short, punchy copy: "Slay your feed 🔥"
+    - Visuals: UGC-style videos, memes
+    - CTA: "Tag a friend & win!"
+  </Tab>
+</Tabs>
+
+## Best Practices for High-Converting Ads
+
+Apply these proven strategies to elevate your creatives.
+
+<Columns cols={3}>
+  <Card title="Visual Elements" icon="image">
+    Use high-res images (`>1200px`). Maintain 4:5 aspect ratio for Stories. Test A/B variations.
+  </Card>
+  <Card title="Copywriting" icon="edit-3">
+    Keep headlines `<10 words`. Include emotional hooks. End with strong CTAs like "Get Yours Now".
+  </Card>
+  <Card title="Performance Optimization" icon="bar-chart-3">
+    Aim for `<3s` load time. Use brand colors (#8c5cf4). Track CTR > `{2%}` benchmark.
+  </Card>
+</Columns>
+
+<Expandable title="Advanced A/B Testing Tips" default-open="false">
+  Run tests on 3 variants:
+  1. Control: Original creative
+  2. Variant A: New headline
+  3. Variant B: Different image
+
+  Monitor metrics: CTR, Conversion Rate, ROAS.
+</Expandable>
+
+<Callout kind="success">
+  Track your campaigns in AdsTurbo Analytics for real-time insights and iterative improvements.
+</Callout>

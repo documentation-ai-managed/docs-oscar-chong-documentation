@@ -1,0 +1,149 @@
+---
+title: AdsTurbo Changelog
+description: Track the latest updates, new features, and improvements in AdsTurbo to stay informed about platform enhancements.
+---
+
+## Overview
+
+Stay current with AdsTurbo's evolution. You receive regular updates that enhance AI-driven ad creation, campaign optimization, and analytics. Review release notes below to understand new capabilities and migration steps.
+
+<Callout kind="info">
+  Enable email notifications in your account settings to get instant alerts on major releases.
+</Callout>
+
+## Quick Access to Key Features
+
+<Columns cols={3}>
+  <Card title="AI Ad Generator" icon="zap" href="/docs/ai-generator">
+    Create high-converting creatives in seconds using advanced AI models.
+  </Card>
+  <Card title="Campaign Analytics" icon="bar-chart-3" href="/docs/analytics">
+    Gain insights into ROI with real-time performance dashboards.
+  </Card>
+  <Card title="A/B Testing" icon="git-branch" href="/docs/ab-testing">
+    Optimize ads through automated multivariate testing.
+  </Card>
+</Columns>
+
+## Recent Releases
+
+<Update label="2024-10-15" description="v1.2.0" tags={["feature", "improvement"]}>
+
+## New Features
+
+- Introduced AI Ad Variant Generator: Generate 10+ creative variations from a single prompt.
+- Added real-time A/B testing dashboard with statistical significance indicators.
+
+## Improvements
+
+- Enhanced ad preview rendering speed by `>40%`.
+- Improved mobile responsiveness for campaign editor.
+
+## Bug Fixes
+
+- Fixed intermittent failures in bulk ad uploads.
+- Resolved token refresh issues during long sessions.
+
+To leverage new features, update your SDK:
+
+<CodeGroup tabs="JavaScript,Python">
+```javascript
+import { AdsTurbo } from '@adsturbo/sdk';
+
+const client = new AdsTurbo({ apiKey: 'YOUR_API_KEY' });
+const variants = await client.creatives.generateVariants({
+  prompt: 'Modern sneaker ad for athletes',
+  count: 10
+});
+```
+```python
+from adsturbo import Client
+
+client = Client(api_key='YOUR_API_KEY')
+variants = client.creatives.generate_variants(
+    prompt='Modern sneaker ad for athletes',
+    count=10
+)
+```
+</CodeGroup>
+
+</Update>
+
+<Update label="2024-09-20" description="v1.1.0" tags={["feature", "bugfix"]}>
+
+## New Features
+
+- Launched Performance Insights API for programmatic access to metrics.
+- Integrated one-click export to Google Ads and Meta platforms.
+
+## Improvements
+
+- Upgraded analytics engine for `>25%` faster query times.
+
+## Bug Fixes
+
+- Corrected ad scheduling timezone mismatches.
+- Patched cross-origin request errors in embedded previews.
+
+Update your integration with the new endpoint:
+
+```javascript
+const insights = await fetch('https://api.adsturbo.com/v1/insights/campaigns/123', {
+  headers: { 'Authorization': `Bearer YOUR_API_KEY` }
+});
+```
+
+</Update>
+
+<Update label="2024-08-10" description="v1.0.0" tags={["feature", "breaking"]}>
+
+## New Features
+
+- Core AI ad creation engine with prompt-to-creative workflow.
+- Basic dashboard for campaign management and tracking.
+
+## Breaking Changes
+
+- Migrated to v1 API endpoints. Update all `v0` calls to `v1`.
+
+## Initial Setup Steps
+
+<Steps>
+  <Step title="Install SDK" icon="download">
+    Choose your platform and install the latest version.
+  </Step>
+  <Step title="Configure API Key" icon="key">
+    Add your key from the dashboard.
+  </Step>
+  <Step title="Create First Ad" icon="plus">
+    Use the prompt interface to generate your ad.
+  </Step>
+</Steps>
+
+</Update>
+
+## Stay Updated
+
+<Tabs>
+  <Tab title="Automatic Updates" icon="refresh-cw">
+    Enable auto-updates in your project settings to receive patches seamlessly.
+  </Tab>
+  <Tab title="Manual Migration" icon="tool">
+    Review API changes before upgrading major versions.
+
+    <Callout kind="tip">
+      Test in staging first.
+    </Callout>
+  </Tab>
+</Tabs>
+
+<Expandable title="Upcoming Features" default-open="false">
+
+Expect v1.3.0 in November:
+
+- Video ad generation with AI voiceovers.
+- Advanced audience segmentation using first-party data.
+
+Follow [@AdsTurbo](https://x.com/adsturbo) on X for teasers.
+
+</Expandable>

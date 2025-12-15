@@ -1,0 +1,105 @@
+---
+title: Introduction to AdsTurbo
+description: Discover AdsTurbo, an AI-powered platform that revolutionizes ad creative creation and campaign optimization for businesses seeking higher ROI.
+---
+
+## Overview
+
+AdsTurbo empowers you to create high-converting ad creatives using AI-driven tools. You generate compelling visuals, copy, and layouts tailored to your audience, optimizing campaigns for maximum ROI. Focus on data-driven insights to boost conversions and brand visibility without manual design work.
+
+<Columns cols={3}>
+  <Card title="AI Creative Generation" icon="zap" href="/docs/creative-generation">
+    Automatically produce ad variants from simple prompts.
+  </Card>
+  <Card title="Campaign Optimization" icon="trending-up" href="/docs/optimization">
+    Analyze performance and suggest improvements in real-time.
+  </Card>
+  <Card title="Audience Targeting" icon="users" href="/docs/targeting">
+    Identify ideal segments with precision AI matching.
+  </Card>
+</Columns>
+
+## Core AI-Driven Features
+
+AdsTurbo offers powerful features that streamline your ad workflow. Explore how these tools integrate into your process.
+
+<Tabs>
+  <Tab title="Creative Builder" icon="edit-3">
+    Input your product details and target audience to generate ready-to-use ads.
+
+    <CodeGroup tabs="JavaScript,Python">
+      ```javascript
+      const adsturbo = require('adsturbo-sdk');
+      const client = new adsturbo.Client({ apiKey: 'YOUR_API_KEY' });
+      
+      const creative = await client.creatives.generate({
+        prompt: 'Promote running shoes for marathon runners',
+        platform: 'facebook',
+        format: 'carousel'
+      });
+      console.log(creative.url);
+      ```
+      ```python
+      from adsturbo import Client
+      
+      client = Client(api_key='YOUR_API_KEY')
+      creative = client.creatives.generate(
+        prompt='Promote running shoes for marathon runners',
+        platform='facebook',
+        format='carousel'
+      )
+      print(creative['url'])
+      ```
+    </CodeGroup>
+  </Tab>
+  <Tab title="Performance Analyzer" icon="bar-chart-3">
+    Upload campaign data to receive AI-powered insights.
+
+    ```mermaid
+    graph TD
+        A[Upload Campaign Data] --> B[AI Analysis]
+        B --> C[Optimization Suggestions]
+        C --> D[Apply Changes]
+        D --> A
+    ```
+  </Tab>
+</Tabs>
+
+<Callout kind="tip">
+  Start with the free tier to test creative generation. Upgrade for unlimited optimizations and advanced targeting.
+</Callout>
+
+## Benefits for Advertisers and Marketers
+
+You achieve higher ROI through automated, intelligent ad creation. Save time on design while scaling campaigns effectively.
+
+<Steps>
+  <Step title="Sign Up" icon="user-plus">
+    Create your account at `https://app.adsturbo.com` and verify your email.
+  </Step>
+  <Step title="Generate First Ad" icon="zap">
+    Enter a prompt like "Fitness app banner for gym enthusiasts" and select your platform.
+  </Step>
+  <Step title="Optimize and Launch" icon="rocket">
+    Review AI suggestions, A/B test variants, and deploy to your ad manager.
+  </Step>
+</Steps>
+
+<ExpandableGroup>
+  <Expandable title="Key Benefits Breakdown" default-open="true">
+    
+    | Benefit              | Impact on Your Workflow                  |
+    |----------------------|------------------------------------------|
+    | Time Savings         | Reduce creative production from days to minutes |
+    | Higher Conversions   | AI-optimized ads increase click-through by `<30%` |
+    | Data-Driven Decisions| Real-time insights guide budget allocation |
+    | Scalability          | Generate thousands of variants effortlessly |
+
+    Marketers gain precise audience insights, while advertisers focus on strategy over execution.
+  </Expandable>
+  <Expandable title="Advanced Use Cases">
+    Integrate AdsTurbo with your CRM for dynamic ad personalization based on user behavior.
+  </Expandable>
+</ExpandableGroup>
+
+Ready to transform your ad campaigns? Dive into [Creative Generation](/docs/creative-generation) next.

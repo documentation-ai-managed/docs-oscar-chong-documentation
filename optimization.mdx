@@ -1,0 +1,106 @@
+---
+title: Campaign Optimization Concepts
+description: Explore the key concepts behind AdsTurbo's data-driven insights and AI recommendations to maximize ad performance and ROI.
+---
+
+## Overview
+
+AdsTurbo empowers you to optimize ad campaigns using AI-driven insights and performance metrics. You gain access to real-time data on key indicators like click-through rate (CTR), cost per conversion (CPC), and return on ad spend (ROAS). These concepts help you refine creatives, target audiences, and bidding strategies for maximum ROI.
+
+<Columns cols={3}>
+  <Card title="Performance Metrics" icon="bar-chart-3" href="/docs/metrics">
+    Track CTR, CPC, and ROAS to measure campaign health.
+  </Card>
+  <Card title="AI Recommendations" icon="zap" href="/docs/ai-recs">
+    Leverage machine learning for automated optimizations.
+  </Card>
+  <Card title="Insight Analysis" icon="search" href="/docs/insights">
+    Dive into data visualizations for actionable decisions.
+  </Card>
+</Columns>
+
+## Understanding Performance Metrics
+
+You start optimization by monitoring core metrics. CTR measures ad engagement as clicks divided by impressions. Aim for a CTR `{>1%}` on display ads. CPC tracks spend efficiency, while ROAS calculates revenue per ad dollar (`revenue / ad_spend`).
+
+| Metric | Formula | Target Benchmark |
+|--------|---------|------------------|
+| CTR | `clicks / impressions` | `{>2%}` for search ads |
+| CPC | `total_spend / clicks` | `{< $2}` average |
+| ROAS | `revenue / ad_spend` | `{>4x}` for e-commerce |
+
+<Callout kind="tip">
+  Focus on ROAS first for direct ROI impact. Use AdsTurbo's dashboard to set custom alerts for metrics dropping below thresholds.
+</Callout>
+
+## AI-Powered Optimization Strategies
+
+AdsTurbo's AI analyzes your campaign data to suggest adjustments. You receive recommendations like audience refinement or creative A/B testing.
+
+<Steps>
+  <Step title="Review AI Insights" icon="eye">
+    Access the Insights tab in your dashboard. AI flags underperforming creatives based on engagement patterns.
+  </Step>
+  <Step title="Apply Recommendations" icon="check-circle">
+    Select suggested bid adjustments or pause low-ROAS keywords.
+  </Step>
+  <Step title="Test and Iterate" icon="refresh-cw">
+    Run A/B tests on AI-proposed variants and monitor results over 7 days.
+  </Step>
+</Steps>
+
+```mermaid
+graph TD
+    A[Campaign Data] --> B[AI Analysis]
+    B --> C[Recommendations]
+    C --> D[A/B Testing]
+    D --> E[Optimized Performance]
+```
+
+## Analyzing Insights for Better Conversions
+
+You analyze insights using AdsTurbo's API or dashboard exports. Extract metrics to identify trends, such as high CTR but low conversions indicating poor landing pages.
+
+<Tabs>
+  <Tab title="JavaScript" icon="code">
+    ```javascript
+    const adsTurbo = new AdsTurboClient({ apiKey: 'YOUR_API_KEY' });
+    const insights = await adsTurbo.campaigns.listInsights('campaign-123');
+    console.log(insights.roas); // e.g., 5.2
+    if (insights.ctr < 0.02) {
+      console.log('Optimize creatives');
+    }
+    ```
+  </Tab>
+  <Tab title="Python" icon="python">
+    ```python
+    from adsturbo import AdsTurboClient
+    client = AdsTurboClient(api_key='YOUR_API_KEY')
+    insights = client.campaigns.list_insights('campaign-123')
+    print(insights['roas'])  # e.g., 5.2
+    if insights['ctr'] < 0.02:
+        print('Optimize creatives')
+    ```
+  </Tab>
+</Tabs>
+
+<Expandable title="Advanced Conversion Funnel Analysis" default-open="false">
+  Break down your funnel: impressions `{>` top-of-funnel}, clicks `{>` mid-funnel}, conversions `{>` bottom-funnel}. Use cohort analysis to track user retention post-click.
+
+  <CodeGroup tabs="SQL">
+    ```sql
+    SELECT
+      campaign_id,
+      AVG(ctr) as avg_ctr,
+      SUM(conversions) as total_conversions
+    FROM ad_insights
+    WHERE date >= '2024-01-01'
+    GROUP BY campaign_id
+    HAVING avg_ctr > 0.015;
+    ```
+  </CodeGroup>
+</Expandable>
+
+<Callout kind="success">
+  Consistent application of these concepts boosts ROAS by up to 30% within the first month.
+</Callout>

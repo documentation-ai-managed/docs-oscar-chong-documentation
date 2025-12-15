@@ -1,0 +1,158 @@
+---
+title: Quick Start with AdsTurbo
+description: A fast guide to set up your account and launch your first ad campaign using AdsTurbo's intuitive interface.
+---
+
+## Overview
+
+Get started with AdsTurbo in minutes. Follow these steps to register, create your first AI-generated ad creative, and launch a campaign. AdsTurbo's dashboard simplifies ad optimization for maximum conversions.
+
+<Callout kind="tip">
+  New users receive `{50}` free credits upon signup to test ad generation.
+</Callout>
+
+## Register and Onboard
+
+Sign up and complete onboarding to access the dashboard.
+
+<Steps>
+  <Step title="Create Account" icon="user-plus">
+    Visit [adsturbo.com](https://adsturbo.com) and click **Sign Up**.
+
+    Enter your email, create a password, and verify via the confirmation link sent to your inbox.
+  </Step>
+  <Step title="Complete Onboarding" icon="check-circle">
+    Log in and follow the setup wizard:
+
+    - Select your business type (e.g., e-commerce, SaaS).
+    - Define target audience (age `{18-35}`, interests: fitness).
+    - Connect payment method for post-trial usage.
+  </Step>
+  <Step title="Access Dashboard" icon="dashboard">
+    Navigate to the **Creatives** tab to begin generating ads.
+  </Step>
+</Steps>
+
+## Create Your First Ad Creative
+
+Use AdsTurbo's AI to generate high-converting visuals and copy.
+
+<Columns cols={2}>
+  <Card title="Supported Formats" icon="image" href="/docs/formats">
+    Banners, videos, social posts for platforms like Google Ads and Meta.
+  </Card>
+  <Card title="AI Optimization" icon="zap" href="/docs/ai-features">
+    Auto-generates A/B variants with predicted CTR `{>2.5%}`.
+  </Card>
+</Columns>
+
+<Tabs>
+  <Tab title="Banner Ad" icon="square">
+    <Steps>
+      <Step title="Input Details">
+        In the dashboard, select **New Creative** > **Banner**.
+
+        Enter campaign goal (`"Drive Traffic"`), product image, and headline (`"Boost Sales 30%"`).
+      </Step>
+      <Step title="Generate">
+        Click **Generate**. Review AI suggestions and edit copy if needed.
+      </Step>
+      <Step title="Export">
+        Download PNG or get embed code:
+
+        ```html
+        <img src="https://cdn.adsturbo.com/creatives/your-creative-id.png" alt="Ad Banner" width="300" height="250">
+        ```
+      </Step>
+    </Steps>
+  </Tab>
+  <Tab title="Video Ad" icon="video">
+    <Steps>
+      <Step title="Upload Assets">
+        Choose **Video** format, upload script text or voiceover audio.
+      </Step>
+      <Step title="Customize">
+        Set duration (`{15}` seconds), style (dynamic, minimalist).
+      </Step>
+      <Step title="Preview & Save">
+        Preview on mobile/desktop, then save to library.
+      </Step>
+    </Steps>
+  </Tab>
+</Tabs>
+
+<Callout kind="success">
+  Save time: AI generates `{10}` variants in under `{30}` seconds.
+</Callout>
+
+## Launch Your Initial Campaign
+
+Set up targeting and budget for quick results.
+
+<Steps>
+  <Step title="New Campaign" icon="rocket">
+    Go to **Campaigns** > **Create Campaign**.
+
+    Name it (`"Q4 Fitness Promo"`), set budget (`$100` daily).
+  </Step>
+  <Step title="Add Creative & Targeting" icon="target">
+    Upload your creative. Define audience:
+
+    | Platform | Geo      | Demographics     |
+    |----------|----------|------------------|
+    | Meta     | US       | `{25-44}`, Male |
+    | Google   | Global   | Interests: Gym  |
+  </Step>
+  <Step title="Review & Launch" icon="play">
+    Preview performance predictions (e.g., estimated `{500}` impressions).
+
+    Click **Launch**. Monitor in real-time dashboard.
+  </Step>
+</Steps>
+
+## Next Steps
+
+<Expandable title="Troubleshooting Common Issues" default-open="false">
+  - **Low generation credits?** Check billing in **Account** settings.
+  - **Creative rejected?** Ensure assets meet platform guidelines (no trademarks).
+  - **API Integration:** Use `<CodeGroup>` below for programmatic access.
+</Expandable>
+
+<CodeGroup tabs="JavaScript,Python">
+  ```javascript
+  const response = await fetch('https://api.adsturbo.com/v1/creatives', {
+    method: 'POST',
+    headers: {
+      'Authorization': 'Bearer YOUR_API_KEY',
+      'Content-Type': 'application/json'
+    },
+    body: JSON.stringify({
+      goal: 'conversions',
+      format: 'banner',
+      audience: { age: '25-35' }
+    })
+  });
+  const creative = await response.json();
+  console.log(creative.url);
+  ```
+  ```python
+  import requests
+
+  response = requests.post(
+      'https://api.adsturbo.com/v1/creatives',
+      headers={
+          'Authorization': 'Bearer YOUR_API_KEY',
+          'Content-Type': 'application/json'
+      },
+      json={
+          'goal': 'conversions',
+          'format': 'banner',
+          'audience': {'age': '25-35'}
+      }
+  )
+  creative = response.json()
+  print(creative['url'])
+  ```
+</CodeGroup>
+
+Track your first campaign's ROI and iterate with AdsTurbo's analytics.
